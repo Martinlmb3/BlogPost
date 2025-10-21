@@ -20,9 +20,9 @@ export const metadata: Metadata = {
   title: "BlogPost",
   description: "Create, Post and Share you beatiful pictures",
   icons: {
-    icon: '/logo.svg', // ou .png
-    apple: '/logo.svg',
-    shortcut: '/logo.svg',
+    icon: '/BlogPost - Logo.svg',
+    apple: '/BlogPost - Logo.svg',
+    shortcut: '/BlogPost - Logo.svg',
   },
 };
 

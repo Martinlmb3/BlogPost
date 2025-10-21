@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { buttonVariants } from "../ui/button";
 import {
   RegisterLink,
@@ -18,7 +19,14 @@ export function Navbar() {
   return (
     <nav className="py-5 flex items-center justify-between bg-white dark:bg-gray-900 border-b border-gray-200 dark:border-gray-800 px-6 w-full shadow-sm">
       <div className="flex items-center gap-6">
-        <Link href="/">
+        <Link href="/" className="flex items-center gap-2">
+          <Image
+            src="/BlogPost - Logo.svg"
+            alt="BlogPost Logo"
+            width={40}
+            height={40}
+            className="dark:invert"
+          />
           <h1 className="text-3xl font-semibold">
             Blog<span className="text-green-500">Post</span>
           </h1>

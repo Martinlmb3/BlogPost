@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 
 export function Footer(){
     return (
@@ -9,7 +10,16 @@ export function Footer(){
                 <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
                     {/* Brand Section */}
                     <div className="md:col-span-2">
-                        <h3 className="text-2xl font-bold mb-4">Blog<span className="text-green-500">Post</span></h3>
+                        <div className="flex items-center gap-2 mb-4">
+                            <Image
+                                src="/BlogPost - Logo.svg"
+                                alt="BlogPost Logo"
+                                width={32}
+                                height={32}
+                                className="dark:invert"
+                            />
+                            <h3 className="text-2xl font-bold">Blog<span className="text-green-500">Post</span></h3>
+                        </div>
                         <p className="text-muted-foreground mb-6 max-w-md">
                             Share your stories with the world. Create beautiful blog posts with ease and connect with readers who share your passions.
                         </p>
